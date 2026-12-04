@@ -17,9 +17,9 @@ export const site = {
 };
 
 export const socials = [
-  { label: "LinkedIn", href: "#", icon: "linkedin" },
-  { label: "Instagram", href: "#", icon: "instagram" },
-  { label: "Facebook", href: "#", icon: "facebook" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/qualrec-digital", icon: "linkedin" },
+  { label: "Instagram", href: "https://www.instagram.com/qualrecdigital/", icon: "instagram" },
+  { label: "Facebook", href: "https://www.facebook.com/qualrecdigital", icon: "facebook" },
 ];
 
 export const mainNav = [
