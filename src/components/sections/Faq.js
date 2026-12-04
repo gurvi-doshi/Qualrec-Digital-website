@@ -7,18 +7,18 @@ import Rich from "../ui/Rich";
 import { PlusIcon } from "../ui/icons";
 
 // Animated accordion of frequently asked questions.
-export default function Faq({ items }) {
+export default function Faq({ items, eyebrow, title = "FAQs", soft = true }) {
   const [open, setOpen] = useState(0);
 
   return (
-    <section className="bg-soft py-20 lg:py-24">
+    <section className={`py-20 lg:py-24 ${soft ? "bg-soft" : ""}`}>
       <div className="container-x">
-        <SectionHeading center title="FAQs" />
+        <SectionHeading center eyebrow={eyebrow} title={title} />
         <div className="mx-auto mt-12 max-w-3xl space-y-4">
           {items.map((item, i) => {
             const isOpen = open === i;
             return (
-              <div key={item.q} className="overflow-hidden rounded-2xl bg-white shadow-card">
+              <div key={item.q} className={`overflow-hidden rounded-2xl shadow-card ${soft ? "bg-white" : "bg-soft"}`}>
                 <h3>
                   <button
                     type="button"

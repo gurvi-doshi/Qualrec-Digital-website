@@ -30,6 +30,7 @@ export default function Footer() {
             <h2 className="mb-5 font-heading text-sm font-semibold uppercase tracking-[0.2em] text-white">Company</h2>
             <ul className="space-y-3 text-sm">
               <li><Link href="/about" className={linkClass}>About Us</Link></li>
+              <li><Link href="/pricing" className={linkClass}>Pricing</Link></li>
               <li><Link href="/free-website-audit" className={linkClass}>Free Website Audit</Link></li>
               <li><Link href="/contact" className={linkClass}>Contact Us</Link></li>
             </ul>
@@ -56,7 +57,9 @@ export default function Footer() {
                 <a
                   key={s.label}
                   href={s.href}
-                  aria-label={`Qualrec Digital on ${s.label}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Qualrec Digital on ${s.label} (opens in a new tab)`}
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-electric hover:bg-electric"
                 >
                   <SocialIcon name={s.icon} />

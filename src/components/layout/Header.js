@@ -48,7 +48,7 @@ export default function Header() {
         <Logo />
 
         {/* Desktop navigation */}
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
           {mainNav.map((item) =>
             item.hasDropdown ? (
               <div key={item.href} className="group relative">
@@ -90,7 +90,7 @@ export default function Header() {
           )}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden xl:block">
           <Button href="/contact">Book a Free Strategy Call</Button>
         </div>
 
@@ -101,7 +101,7 @@ export default function Header() {
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
           aria-label={menuOpen ? "Close menu" : "Open menu"}
-          className="relative flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-soft lg:hidden"
+          className="relative flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-soft xl:hidden"
         >
           <span
             className={`absolute h-0.5 w-6 bg-current transition-transform duration-300 ${
@@ -127,7 +127,7 @@ export default function Header() {
             animate={{ opacity: 1, height: "calc(100dvh - 5rem)" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: "easeOut" }}
-            className="overflow-y-auto border-t border-soft bg-white lg:hidden"
+            className="overflow-y-auto border-t border-soft bg-white xl:hidden"
           >
             <div className="container-x flex flex-col gap-1 py-6">
               {mainNav.map((item) =>

@@ -16,10 +16,18 @@ export function validate(body, schema) {
       continue;
     }
 
+    // Several tick boxes with the same name, e.g. "Services you need"
+    if (rule.type === "multi") {
+      const picked = [value].flat().filter((v) => rule.options.includes(v));
+      if (rule.required && !picked.length) errors[key] = rule.message || "Please choose at least one option.";
+      data[key] = picked.join(", ");
+      continue;
+    }
+
     value = typeof value === "string" ? value.trim() : "";
 
     if (!value) {
-      if (rule.required) errors[key] = `Please enter your ${rule.label.toLowerCase()}.`;
+      if (rule.required) errors[key] = rule.message || `Please enter your ${rule.label.toLowerCase()}.`;
       data[key] = "";
       continue;
     }

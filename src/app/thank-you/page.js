@@ -13,6 +13,10 @@ const messages = {
     title: "Thank you. We’ve received your enquiry.",
     text: "A member of our team will reply within one working day to arrange your call.",
   },
+  quote: {
+    title: "Thank you. We’ve received your request.",
+    text: "We’ll reply within one working day with next steps for your quote.",
+  },
   audit: {
     title: "Thank you. We’ve received your audit request.",
     text: "Our team will review your website and send your top five priorities within 3 working days.",

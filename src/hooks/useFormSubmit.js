@@ -13,7 +13,14 @@ export function useFormSubmit(endpoint, successUrl = "/thank-you") {
   async function handleSubmit(event) {
     event.preventDefault();
     const form = event.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const formData = new FormData(form);
+    // Fields that appear more than once (tick box groups) are sent as a list.
+    const data = Object.fromEntries(
+      [...new Set(formData.keys())].map((key) => {
+        const values = formData.getAll(key);
+        return [key, values.length > 1 ? values : values[0]];
+      })
+    );
 
     setStatus("sending");
     setErrors({});

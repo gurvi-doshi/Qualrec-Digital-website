@@ -24,6 +24,7 @@ export const socials = [
 
 export const mainNav = [
   { label: "Services", href: "/services", hasDropdown: true },
+  { label: "Pricing", href: "/pricing" },
   { label: "About Us", href: "/about" },
   { label: "Free Website Audit", href: "/free-website-audit" },
   { label: "Contact Us", href: "/contact" },
